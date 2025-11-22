@@ -1,0 +1,5 @@
+{
+  "name": "SilentBot Online",
+  "description": "A terminal-style cyber-intelligence suite powered by Gemini, featuring image analysis, manipulation, deep reasoning, and live web reconnaissance.",
+  "requestFramePermissions": []
+}
