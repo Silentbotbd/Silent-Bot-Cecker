@@ -1,7 +1,7 @@
-import { GoogleGenAI, Type } from "@google/genai";
+import { silent_Bot_checker, Type } from "@silentbotonline/silent_Bot_checker";
 
 // Initialize client
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const bot = new silent_Bot_checker({ apiKey: process.env.API_KEY });
 
 /**
  * Image Analysis using Gemini 3 Pro
